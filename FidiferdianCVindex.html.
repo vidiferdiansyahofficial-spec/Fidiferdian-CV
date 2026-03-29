@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fidi Ferdian - Digital Marketing & Content Creator</title>
+    <style>
+        /* CSS Styling Dasar */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0d1128; /* Warna biru gelap sesuai PDF */
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #070a1a;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 0;
+            padding: 0;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        nav a:hover { color: #00bcd4; }
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+            border-bottom: 1px solid #1a2245;
+        }
+        h1, h2, h3 { color: #ffffff; }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; letter-spacing: 2px;}
+        .hero p { font-size: 1.2rem; color: #a0a5c0; letter-spacing: 1px;}
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .card {
+            background: #151b3b;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill-tag {
+            background: #232b59;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: #070a1a;
+        }
+        a { color: #00bcd4; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>FIDI FERDIAN</h1>
+        <p>DIGITAL MARKETING | CONTENT CREATOR</p>
+    </section>
+
+    <section id="about">
+        <h2>ABOUT ME</h2>
+        <p>Digital marketing & Content Creator with over 5 years of experience, specializing in social media management, meta Ads and content creation.</p>
+        <p>Proven ability to develop data driven strategies that enhance brand visibility, user engagement, and conversions. Passionate about digital growth, content optimization, and innovative online campaigns.</p>
+        
+        <div class="card" style="margin-top: 20px;">
+            <p><strong>Location:</strong> Bogor City, West Indonesia</p>
+            <p><strong>DOB:</strong> Bogor, 07/05/1996</p>
+        </div>
+    </section>
+
+    <section id="resume">
+        <h2>EXPERIENCE</h2>
+        <div class="card" style="margin-bottom: 15px;">
+            <h3>THE MECHANISM (PVT) LTD. / DUNK SHOP / MOROCCAN BEAUTY CENTER (MALDIVES)</h3>
+            <p><em>Digital Marketing | 2023 - Present</em></p>
+            <ul>
+                <li>Plan an Campaign Digital & Social Media Marketing</li>
+                <li>Content Creator, Meta Ads, Photography, Videography</li>
+            </ul>
+        </div>
+        <div class="card" style="margin-bottom: 15px;">
+            <h3>CV. WIHANSTUDIO (INDONESIA)</h3>
+            <p><em>Digital Marketing Graphic Design | 2018 - 2023</em></p>
+            <ul>
+                <li>Designing by client order & Graphic design for company</li>
+                <li>Designing a Social media storyboard</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>PT. VIVO (INDONESIA)</h3>
+            <p><em>Promotor | 2015 - 2018</em></p>
+            <ul>
+                <li>Sales Retail Smartphone</li>
+            </ul>
+        </div>
+
+        <h2 style="margin-top: 40px;">SKILLS</h2>
+        <div class="grid">
+            <div>
+                <h3>Software & Creative</h3>
+                <div class="skills-list">
+                    <span class="skill-tag">Photoshop</span>
+                    <span class="skill-tag">Illustrator</span>
+                    <span class="skill-tag">After Effects</span>
+                    <span class="skill-tag">Premiere Pro</span>
+                    <span class="skill-tag">Canva</span>
+                    <span class="skill-tag">CapCut</span>
+                    <span class="skill-tag">Photography</span>
+                    <span class="skill-tag">Videography</span>
+                </div>
+            </div>
+            <div>
+                <h3>AI Skills</h3>
+                <div class="skills-list">
+                    <span class="skill-tag">Chat GPT</span>
+                    <span class="skill-tag">Microsoft Copilot AI</span>
+                    <span class="skill-tag">Deepseek</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2>PORTFOLIO & ACHIEVEMENTS</h2>
+        <p><em>Catatan: Di bagian ini Anda dapat menambahkan tag &lt;img src="..."&gt; untuk menampilkan aset visual Anda.</em></p>
+        <ul>
+            <li>Social Media Campaigns (Wardrobe Dunk, The Mechanism, Moroccan Beauty, Dunk.mv)</li>
+            <li>Meta Ads Insight Growth (123% view increase in 28 days)</li>
+            <li>Graphic Design Projects (PSG Champions League artwork, Xiaomi Partners Sales Meeting 2024)</li>
+            <li>Microsoft AI Certifications: Fundamental AI Concepts, Responsible AI with GitHub Copilot, Develop generative AI apps.</li>
+        </ul>
+    </section>
+
+    <footer id="contact">
+        <h2>THANK YOU!</h2>
+        <p>Contact me:</p>
+        <p>Email: <a href="mailto:vidiferdiansyahofficial@gmail.com">vidiferdiansyahofficial@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/fidiferdian" target="_blank">linkedin.com/in/fidiferdian</a></p>
+        <p>Phone: (+62) 881 1727 909 | (+960) 7222 974</p>
+    </footer>
+
+</body>
+</html>
